@@ -5,7 +5,7 @@ import platform
 import os
 
 
-LHOST="192.168.1.42"
+LHOST="192.168.x.x"
 LPORT=443
 BUFFER_SIZE=1024
 os_name=platform.system()
